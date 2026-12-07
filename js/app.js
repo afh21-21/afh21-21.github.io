@@ -12,11 +12,7 @@ async function bootstrap() {
     currentLang = newLang;
     renderAll();
   });
-
-  // Inisialisasi pelacak kursor untuk VS Code Pet
   setupVsCodePet();
-
-  // Otomatis ganti SVG GitHub (-dark / -light) saat atribut data-theme berubah
   const themeObserver = new MutationObserver(() => syncGithubCards());
   themeObserver.observe(document.documentElement, {
     attributes: true,
@@ -38,7 +34,6 @@ function renderAll() {
   if (!appConfig) return;
   const dict = appConfig.i18n[currentLang] || appConfig.i18n['en-US'];
 
-  // Profile Info
   const avatar = document.getElementById('profile-avatar');
   avatar.src = appConfig.profile.avatar;
   attachImageFallback(avatar, appConfig.profile.fallbackAvatar);
@@ -55,7 +50,6 @@ function renderAll() {
   document.getElementById('section-links-title').textContent = dict.sectionLinks;
   document.getElementById('section-github-title').textContent = dict.sectionGithub;
 
-  // Social Icons
   const socialRow = document.getElementById('social-row');
   socialRow.innerHTML = appConfig.socials.map((s) => `
     <a href="${s.url}" target="_blank" rel="noopener noreferrer" class="social-btn bouncy" title="${s.label}" aria-label="${s.label}">
@@ -81,16 +75,13 @@ function renderAll() {
     `;
   }).join('');
 
-  // Event Listener yang responsif untuk desktop & mobile
   linksContainer.querySelectorAll('.link-card').forEach((card) => {
     const id = card.dataset.linkId;
     
-    // Klik pada card secara keseluruhan
     card.addEventListener('click', () => {
       triggerClickGuard(card, 220, () => openPreviewModal(id));
     });
 
-    // Klik spesifik pada tombol '•••'
     const moreBtn = card.querySelector('.link-more-btn');
     if (moreBtn) {
       moreBtn.addEventListener('click', (e) => {
@@ -100,7 +91,6 @@ function renderAll() {
     }
   });
 
-  // Render Live GitHub SVG Cards
   syncGithubCards();
 }
 
