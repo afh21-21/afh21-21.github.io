@@ -38,6 +38,13 @@
   ],
   "links": [
     {
+      "id": "brand-manifesto",
+      "url": "about.html",
+      "icon": "https://cdn.simpleicons.org/archlinux/e3ab20",
+      "featured": true,
+      "category": "brand"
+    },
+    {
       "id": "wa-channel",
       "url": "https://whatsapp.com/channel/0029Vb8z0o4EquiN4xtNHJ2q",
       "icon": "https://cdn.simpleicons.org/whatsapp/e3ab20",
@@ -82,7 +89,7 @@
   ],
   "i18n": {
     "en-US": {
-      "bio": "The Craftsmanship & The Ownership • Performance, Stability, Privacy.",
+      "bio": "Zero Bloat. Total Control. • Lean Architecture & Full Ownership.",
       "statusText": "Crafting WolfieMD & Systems",
       "sectionLinks": "Links & Channels",
       "sectionGithub": "Live GitHub Overview",
@@ -90,6 +97,10 @@
       "previewOpen": "Continue to Link",
       "copiedToast": "Link copied to clipboard!",
       "items": {
+        "brand-manifesto": {
+          "title": "⌬ Vision, Mission & Brand Philosophy",
+          "subtitle": "Zero Bloat. Total Control. • Engineered from the Ground Up"
+        },
         "wa-channel": {
           "title": "⌬The_Flynner's⌬ Official Channel",
           "subtitle": "WhatsApp Updates, Releases & Announcements"
@@ -117,7 +128,7 @@
       }
     },
     "en-UK": {
-      "bio": "The Craftsmanship & The Ownership • Performance, Stability, Privacy.",
+      "bio": "Zero Bloat. Total Control. • Lean Architecture & Full Ownership.",
       "statusText": "Crafting WolfieMD & Systems",
       "sectionLinks": "Links & Channels",
       "sectionGithub": "Live GitHub Overview",
@@ -125,6 +136,10 @@
       "previewOpen": "Continue to Link",
       "copiedToast": "Link copied to clipboard!",
       "items": {
+        "brand-manifesto": {
+          "title": "⌬ Vision, Mission & Brand Philosophy",
+          "subtitle": "Zero Bloat. Total Control. • Engineered from the Ground Up"
+        },
         "wa-channel": {
           "title": "⌬The_Flynner's⌬ Official Channel",
           "subtitle": "WhatsApp Updates, Releases & Announcements"
@@ -152,7 +167,7 @@
       }
     },
     "id": {
-      "bio": "The Craftsmanship & The Ownership • Performa, Stabilitas, Privasi.",
+      "bio": "Zero Bloat. Total Control. • Arsitektur Ramping & Kendali Penuh.",
       "statusText": "Merakit WolfieMD & Sistem",
       "sectionLinks": "Tautan & Saluran",
       "sectionGithub": "Ringkasan GitHub Langsung",
@@ -160,6 +175,10 @@
       "previewOpen": "Lanjut ke Tautan",
       "copiedToast": "Tautan berhasil disalin!",
       "items": {
+        "brand-manifesto": {
+          "title": "⌬ Visi, Misi & Filosofi Brand",
+          "subtitle": "Zero Bloat. Total Control. • Dibangun dari Akar"
+        },
         "wa-channel": {
           "title": "Saluran Resmi ⌬The_Flynner's⌬",
           "subtitle": "Pembaruan WhatsApp, Rilis & Pengumuman"
@@ -187,7 +206,7 @@
       }
     },
     "ru": {
-      "bio": "Мастерство и Владение • Производительность, Стабильность, Приватность.",
+      "bio": "Zero Bloat. Total Control. • Чистая архитектура и полный контроль.",
       "statusText": "Разработка WolfieMD и систем",
       "sectionLinks": "Ссылки и Каналы",
       "sectionGithub": "Обзор GitHub",
@@ -195,6 +214,10 @@
       "previewOpen": "Перейти по ссылке",
       "copiedToast": "Ссылка скопирована!",
       "items": {
+        "brand-manifesto": {
+          "title": "⌬ Видение, Миссия и Философия Бренда",
+          "subtitle": "Zero Bloat. Total Control. • Спроектировано с нуля"
+        },
         "wa-channel": {
           "title": "Официальный канал ⌬The_Flynner's⌬",
           "subtitle": "Обновления WhatsApp, релизы и анонсы"
@@ -222,7 +245,7 @@
       }
     },
     "zh": {
-      "bio": "匠心与掌控 • 性能、稳定、隐私。",
+      "bio": "Zero Bloat. Total Control. • 精简架构与完全掌控。",
       "statusText": "正在构建 WolfieMD 与系统",
       "sectionLinks": "链接与频道",
       "sectionGithub": "GitHub 实时概览",
@@ -230,6 +253,10 @@
       "previewOpen": "继续访问",
       "copiedToast": "链接已复制到剪贴板！",
       "items": {
+        "brand-manifesto": {
+          "title": "⌬ 愿景、使命与品牌哲学",
+          "subtitle": "Zero Bloat. Total Control. • 从底层精工打造"
+        },
         "wa-channel": {
           "title": "⌬The_Flynner's⌬ 官方频道",
           "subtitle": "WhatsApp 更新、版本发布与公告"
