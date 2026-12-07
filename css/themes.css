@@ -3,7 +3,6 @@
   --spring-curve: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-/* 1. IMPERIAL DARK (Default — Hitam Pekat + Emas Mewah) */
 [data-theme="imperial"] {
   --bg-page: #080c14;
   --bg-gradient: radial-gradient(circle at top right, rgba(227, 171, 32, 0.08), transparent 45%);
@@ -23,7 +22,6 @@
   --backdrop-blur: none;
 }
 
-/* 2. MATERIAL YOU (Android 14+ — Sudut Pil Ekstra Membulat & Tonal Surface) */
 [data-theme="material"] {
   --bg-page: #131318;
   --bg-gradient: none;
@@ -43,7 +41,6 @@
   --backdrop-blur: none;
 }
 
-/* 3. CATPPUCCIN MOCHA (Developer VS Code Vibe — Pastel Mauve & Outline Tegas) */
 [data-theme="catppuccin"] {
   --bg-page: #1e1e2e;
   --bg-gradient: none;
@@ -63,7 +60,6 @@
   --backdrop-blur: none;
 }
 
-/* 4. APPLE ELEGANT (macOS/iOS Light Frosted Glass) */
 [data-theme="apple"] {
   --bg-page: #f5f5f7;
   --bg-gradient: radial-gradient(circle at top left, #ffffff, #e8e8ed);
@@ -101,11 +97,9 @@
   --shadow-card: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
   --backdrop-blur: blur(16px);
   
-  /* Background Gambar Eksklusif */
   --custom-bg: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1920&auto=format&fit=crop');
 }
 
-/* Mengaktifkan Wallpaper Wallpaper Latar Belakang Khusus Tema Glass */
 [data-theme="glass"] body {
   background-image: var(--custom-bg);
   background-size: cover;
